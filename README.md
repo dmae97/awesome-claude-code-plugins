@@ -175,6 +175,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [adamsreview](./plugins/adamsreview)
 - [slicewise](./plugins/slicewise)
 - [bullpen](./plugins/bullpen)
+- [adaptorch](https://github.com/dmae97/adaptorch-claude-plugin) - Hosted MCP client and pre-merge execution receipts for Claude Code via `claude plugin marketplace add dmae97/adaptorch-claude-plugin`. Docs and setup guide at [adaptorch.com/integrations/claude-code/](https://adaptorch.com/integrations/claude-code/).
 
 ### Communication & Integrations
 - [whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin) — WhatsApp channel plugin for Claude Code. Connects as a linked device via Baileys v7 with bidirectional messaging, full media support, voice transcription, permission relay, and access control.
