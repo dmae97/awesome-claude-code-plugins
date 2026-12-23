@@ -148,6 +148,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [signals-cli](./plugins/signals-cli)
 
 ### Code Quality Testing
+- [adaptorch-skills](https://github.com/dmae97/adaptorch-skills) - MIT-licensed Agent Skills and offline Python tools for git-bound test verification, conflict-aware DAG planning, provenance synthesis, and PR/CI hazard checks.
 - [autoresearch](./plugins/autoresearch)
 - [api-tester](./plugins/api-tester)
 - [bug-detective](./plugins/bug-detective)
